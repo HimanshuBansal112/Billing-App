@@ -46,7 +46,10 @@ namespace Billing
 		{
 			double.TryParse(Total_Of_Pages.Text, out Total_Of_Pages_double);
 			double.TryParse(Discount_Percentage.Text, out Discount_Percentage_double);
-			Discount_Amount.Text = (Math.Round(Discount_Percentage_double * (Total_Of_Pages_double) / 100, 2)).ToString("F");
+			if (!string.IsNullOrWhiteSpace(Discount_Percentage.Text))
+			{
+				Discount_Amount.Text = (Math.Round(Discount_Percentage_double * (Total_Of_Pages_double) / 100, 2)).ToString("F");
+			}
 			BillingDataService.Instance.Amount.Discount_Amount = Discount_Amount.Text;
 			BillingDataService.Instance.Amount.Discount_Percentage = Discount_Percentage.Text;
 			double.TryParse(Discount_Amount.Text, out Discount_Amount_double);
