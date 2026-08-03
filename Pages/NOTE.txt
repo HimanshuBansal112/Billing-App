@@ -1,0 +1,12 @@
+﻿NOTE: Do not delete any files under Form1.cs
+
+Remember to not click on other pages, if you do then under those files, something like "resx" file will be
+created so remember to remove "resx" from them only to be able to compile it.
+
+if you want to edit them:
+OPTION 1:
+Right click on page in editor and choose view code
+
+OPTION 2:
+You can go to their directory
+and edit them with any editor.
